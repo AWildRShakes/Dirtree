@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: dirtree
+Version: 1.0
+Summary: Directory tree structure generator
+Author: Your Name
+Author-email: your.email@example.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: summary

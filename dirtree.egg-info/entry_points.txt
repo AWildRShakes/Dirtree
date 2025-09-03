@@ -1,0 +1,2 @@
+[console_scripts]
+dirtree = tree_generator:main
